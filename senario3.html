@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Application</title>
+</head>
+<body>
+  <form action="apply.html" method="post" enctype="multipart/form-data">
+    <fieldset>
+      <legend>Applicant Info</legend>
+      <label>Name: <input type="text" name="name" minlength="3" required></label><br><br>
+      <label>Phone: <input type="tel" name="phone" pattern="[6-9][0-9]{9}" required></label><br><br>
+      <label>Email: <input type="email" name="email" required></label><br><br>
+      <label>Portfolio: <input type="url" name="portfolio" placeholder="https://"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Role Preferences</legend>
+      <label>Expected Salary: <input type="number" name="salary" min="15000" max="300000" required></label><br><br>
+      <label>Experience (Yrs): <input type="range" name="exp" min="0" max="15" value="1"></label><br><br>
+      <label>City: <input list="cities" name="city" required></label>
+      <datalist id="cities">
+        <option value="Hyderabad">
+        <option value="Bengaluru">
+        <option value="Chennai">
+      </datalist><br><br>
+      <label>Resume: <input type="file" name="resume" accept=".pdf,.doc,.docx" required></label>
+    </fieldset><br>
+
+    <label><input type="checkbox" required> I confirm the above details are true</label><br><br>
+    <button type="submit">Submit Application</button>
+  </form>
+</body>
+</html>
